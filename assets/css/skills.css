@@ -1,0 +1,52 @@
+/* Reset */
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+width: 90%;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 20px;
+}
+
+/* Card */
+.OutBox {
+background: #ffffff;
+border-radius: 10px;
+padding: 20px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+transition: 0.3s;
+}
+
+/* Hover effect */
+.OutBox:hover {
+transform: translateY(-10px);
+}
+
+/* Skill title box */
+.box {
+background: #0c0ca5;
+color: white;
+padding: 15px;
+border-radius: 8px;
+text-align: center;
+font-weight: bold;
+margin-bottom: 15px;
+}
+
+/* Inner content */
+.innerBox h5 {
+margin-bottom: 10px;
+color: #333;
+}
+
+.innerBox p {
+color: #555;
+line-height: 1.6;
+}

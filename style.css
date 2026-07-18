@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90vw;
+    height: 100vh;
+    border: 0.5px solid black;
+    margin: 50px;
+    padding: 40px;
+    border-radius: 7px;
+    box-shadow: 2px 6px 25px 0px #787873;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+.heading h4 {
+    color: #0c0ca5e9;
+}
+.navbar {
+    display: flex;
+    gap: 10px;
+}
+.navbar a {
+    text-decoration: none;
+    color: #000000e9;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    gap: 40px;
+    padding: 5px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background-color: #060e7d;
+    color: #fff;
+    font-weight: bold;
+}
+.nav-btn {
+    width: 90px;
+    height: 30px;
+    padding: 5px;
+    border: 0.01px solid rgba(0, 0, 0, 0.646);
+    background-color: #fff;
+    color: #060e7d;
+    box-shadow: 1px 10px 19px 0px #d6c6c6;
+    border-radius: 5px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    border: none;
+}
+.nav-btn:hover {
+    background-color: #060e7d;
+    color: #fff;
+    transition: 1.s;
+    touch-action: cross-slide-x;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    padding: 5px;
+    margin-top: 30px;
+}
+
+.boximg {
+    width: 860px;
+    height: 400px;
+    
+}
+
+.boximg img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.hero-content {
+    padding: 50px;
+    margin: 30px;
+    text-align: center;
+}
+
+.btn {
+    width: 100px;
+    height: 30px;
+    padding: 5px;
+    margin-top: 20px;
+    border: 0.01px solid rgba(0, 0, 0, 0.646);
+    background-color: #fff;
+    color: #060e7d;
+    box-shadow: 1px 10px 19px 0px #d6c6c6;
+    border-radius: 5px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    border: none;
+} 
+.name {
+    color: #060e7d;
+}
+
+.hero-content p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #976a6a;
+}
+.red {
+    color: rgb(99, 4, 4);
+}

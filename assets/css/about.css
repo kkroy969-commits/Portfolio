@@ -1,0 +1,101 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background: radial-gradient(circle at top, #ffffff, #1e47ff);
+  color:white;
+}
+
+/* TITLE */
+.title{
+  text-align:center;
+  font-size:50px;
+  margin:40px 0;
+  background: linear-gradient(90deg,#ffffff,#4000ff);
+}
+
+/* LAYOUT */
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:50px;
+  padding:50px;
+}
+
+/* IMAGE */
+.circle{
+  width:300px;
+  height:300px;
+  border-radius:50%;
+  background: radial-gradient(circle,#4f46e5,#ffffff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 0 40px #ffffff;
+}
+
+.circle img{
+  width:300px;
+  height: 300px;
+  border-radius: 50%;
+}
+
+/* GLASS EFFECT */
+.glass{
+  background: rgba(251, 246, 246, 0.05);
+  padding:30px;
+  border-radius:15px;
+  backdrop-filter: blur(10px);
+  width:400px;
+}
+
+/* TEXT */
+.right h2{
+  font-size:28px;
+}
+
+.tag{
+  display:inline-block;
+  margin:10px 0;
+  padding:5px 10px;
+  background:#1e293b;
+  border-radius:5px;
+}
+
+/* PARAGRAPH */
+.right p{
+  margin:15px 0;
+  color:#cbd5f5;
+}
+
+/* INTEREST BUTTONS */
+.interests button{
+  margin:5px;
+  padding:8px 12px;
+  border:none;
+  border-radius:8px;
+  background: linear-gradient(90deg,#3b82f6,#9333ea);
+  color:white;
+  cursor:pointer;
+}
+
+/* MAIN BUTTON */
+.btn{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  background: linear-gradient(90deg,#6366f1,#a855f7);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  box-shadow:0 0 15px #8b5cf6;
+}
